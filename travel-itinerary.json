@@ -1,43 +1,69 @@
-
 {
-    "tripName": "Maddy's summer trip",
-    "traveler": {
-        "name": "Madhurima Ray",
-        "contact": {
-            "email": "maddy@example.com",
-            "phone": "123-456-7890"
-        }
-    },
-    "destinations": [
+  "tripName": "Maddy's summer trip",
+  "traveler": {
+    "name": "Madhurima Ray",
+    "contact": {
+      "email": "maddy@example.com",
+      "phone": "123-456-7890"
+    }
+  },
+  "destinations": [
+    {
+      "location": "London",
+      "arrivalDate": "07-21-2026",
+      "departureDate": "07-25-2026",
+      "transportation": {
+        "mode": "Flight",
+        "cost": 850.00
+      },
+      "activities": [
         {
-            "location": "London",
-            "arrivalDate": "07-21-2026",
-            "departureDate": "07-25-2026",
-            "activities": [
-                {
-                    "title": "Visit the Tower of London",
-                    "time": "10:00 am"
-                },
-                {
-                    "title": "Visit the London Eye",
-                    "time": "4:00 pm"
-                }
-            ]
+          "title": "Visit the Tower of London",
+          "time": "10:00 am"
         },
         {
-            "location": "Agra, India",
-            "arrivalDate": "07-26-2026",
-            "departureDate": "07-28-2026",
-            "activities": [
-                {
-                    "title":"Visit the Taj Mahal",
-                    "time": "10:00 am"
-                },
-                {
-                    "title":"Visit the Agra Fort",
-                    "time":"2:00 pm"
-                }
-            ]
+          "title": "Visit the London Eye",
+          "time": "4:00 pm"
         }
-    ]
+      ]
+    },
+    {
+      "location": "Agra, India",
+      "arrivalDate": "07-26-2026",
+      "departureDate": "07-28-2026",
+      "transportation": {
+        "mode": "Train",
+        "cost": 75.00
+      },
+      "activities": [
+        {
+          "title": "Visit the Taj Mahal",
+          "time": "10:00 am"
+        },
+        {
+          "title": "Visit the Agra Fort",
+          "time": "2:00 pm"
+        }
+      ]
+    },
+    {
+      "location": "Dublin, Ireland",
+      "arrivalDate": "07-29-2026",
+      "departureDate": "08-02-2026",
+      "transportation": {
+        "mode": "Flight",
+        "cost": 950.00
+      },
+      "activities": [
+        {
+          "title": "Visit the Cliffs of Moher",
+          "time": "11:00 am"
+        },
+        {
+          "title": "Tour the Guinness Storehouse",
+          "time": "6:00 pm"
+        }
+      ]
+    }
+  ]
 }
